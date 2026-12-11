@@ -1,4 +1,5 @@
 ﻿using System.Drawing;
+using System.Linq;
 using System.Reflection;
 using System.Threading;
 using System.Windows;
@@ -18,6 +19,12 @@ namespace GhqExplorer
         protected override void OnStartup(StartupEventArgs e)
         {
             base.OnStartup(e);
+
+            if (Setup.TryRun(e.Args.FirstOrDefault()))
+            {
+                Shutdown();
+                return;
+            }
 
             // 二重起動防止
             bool createdNew;

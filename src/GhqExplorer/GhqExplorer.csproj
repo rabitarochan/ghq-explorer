@@ -71,6 +71,7 @@
     <Compile Include="ExplorerHotkey.cs" />
     <Compile Include="ExplorerNavigator.cs" />
     <Compile Include="Ghq.cs" />
+    <Compile Include="Setup.cs" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Properties\AssemblyInfo.cs">
